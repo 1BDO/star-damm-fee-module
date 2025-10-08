@@ -57,10 +57,10 @@ anchor test
 
 This project includes comprehensive documentation:
 
-- **[INTEGRATION_GUIDE.md](INTEGRATION_GUIDE.md)** - Production integration steps
-- **[SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md)** - Technical architecture and design
-- **[TESTS.md](TESTS.md)** - Testing documentation and results
-- **[SECURITY_CHECKLIST.md](SECURITY_CHECKLIST.md)** - Security audit and best practices
+- **[INTEGRATION_GUIDE.md](doc/INTEGRATION_GUIDE.md)** - Production integration steps
+- **[SYSTEM_ARCHITECTURE.md](doc/SYSTEM_ARCHITECTURE.md)** - Technical architecture and design
+- **[TESTS.md](doc/TESTS.md)** - Testing documentation and results
+- **[SECURITY_CHECKLIST.md](doc/SECURITY_CHECKLIST.md)** - Security audit and best practices
 
 ## Usage
 
